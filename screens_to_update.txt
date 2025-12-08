@@ -1,0 +1,29 @@
+✅ ALL SCREENS UPDATED WITH DELETED TANKS FILTERING
+
+1. ✅ tank_list_screen.dart (lib/screens/dashboard/)
+   - COMPLETED: Loads deleted tanks on init
+   - COMPLETED: Filters hardcoded tanks in tank list
+   - COMPLETED: Saves deleted tank names to Firestore
+   - COMPLETED: Deleted tanks persist after navigation
+
+2. ✅ advanced_reports_screen.dart - CustomTankSelectionScreen
+   - COMPLETED: Added DeletedTanksService import
+   - COMPLETED: Loads deleted tanks in initState
+   - COMPLETED: Uses shared aeTankAssignments from DeletedTanksService
+   - COMPLETED: Filters hardcoded tanks in _getAllTanksWithAE()
+
+3. ✅ operator_management_screen.dart  
+   - COMPLETED: Added DeletedTanksService import
+   - COMPLETED: Uses shared aeTankAssignments from DeletedTanksService
+   - COMPLETED: Updated _getAllTanksListSync() to async and filter deleted tanks
+   - COMPLETED: Tank dropdown now excludes deleted hardcoded tanks
+
+SUMMARY:
+- All three screens now use the centralized DeletedTanksService
+- Hardcoded tanks use shared constant: DeletedTanksService.aeTankAssignments
+- Deleted tanks are persistently tracked in Firestore collection 'deleted_tanks'
+- All screens filter deleted tanks from their tank lists
+- No breaking changes to existing functionality
+- Admin dashboard features remain unaffected
+- Operator dashboard features remain unaffected
+

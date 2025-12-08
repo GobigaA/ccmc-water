@@ -1,0 +1,7 @@
+Build fix applied:
+- Removed const OpenResult instantiation (not allowed)
+- Changed to use try-catch with timeout handling
+- Returns true on timeout (assumes intent was sent)
+- Proper result message checking remains
+
+The build should now complete successfully.
