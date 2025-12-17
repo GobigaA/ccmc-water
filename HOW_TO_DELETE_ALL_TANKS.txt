@@ -1,0 +1,91 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO DELETE ALL TANK DOCUMENTS FROM FIRESTORE
+═══════════════════════════════════════════════════════════════
+
+You have 2 options to delete all tanks:
+
+═══════════════════════════════════════════════════════════════
+OPTION 1: DELETE FROM FIREBASE CONSOLE (EASIEST)
+═══════════════════════════════════════════════════════════════
+
+Step 1: Go to Firebase Console
+  → https://console.firebase.google.com
+
+Step 2: Select your project
+  → smart-water-management-63565
+
+Step 3: Go to Firestore Database
+  → Click "Firestore Database" in left menu
+
+Step 4: Navigate to tanks collection
+  → Click on "tanks" collection
+
+Step 5: Delete all documents
+  → Click the 3-dot menu (⋮) next to "tanks"
+  → Select "Delete collection"
+  → Type "tanks" to confirm
+  → Click "Delete"
+
+Step 6: Wait 2-3 minutes
+  → Let Firestore process the deletion
+
+Step 7: Refresh the page
+  → Press Ctrl+Shift+R (hard refresh)
+  → Verify tanks collection is empty
+
+DONE! ✅
+
+═══════════════════════════════════════════════════════════════
+OPTION 2: RUN THE DELETION SCRIPT (FROM YOUR APP)
+═══════════════════════════════════════════════════════════════
+
+Step 1: Open your project in VS Code/Android Studio
+
+Step 2: Open terminal in project folder
+  → cd "c:\Users\Gobiga\Desktop\ccmc water\smart-water"
+
+Step 3: Run the deletion script
+  → dart run delete_all_tanks.dart
+
+Step 4: Wait for completion
+  → You'll see messages like:
+    🔥 Starting tank deletion process...
+    📊 Found XX tank documents
+    🗑️  Deleted: tank_1
+    🗑️  Deleted: tank_2
+    ...
+    ✅ Successfully deleted XX tank documents
+
+Step 5: Verify in Firebase Console
+  → Refresh Firebase Console
+  → Check tanks collection is empty
+
+DONE! ✅
+
+═══════════════════════════════════════════════════════════════
+IMPORTANT NOTES:
+═══════════════════════════════════════════════════════════════
+
+✅ This will delete ALL documents in tanks collection
+✅ Deletion is PERMANENT (cannot be undone)
+✅ After deletion, tanks will NOT reload (we fixed that!)
+✅ You can add new tanks later using "Add Tank" button
+✅ No other collections will be affected
+
+═══════════════════════════════════════════════════════════════
+WHAT HAPPENS AFTER DELETION:
+═══════════════════════════════════════════════════════════════
+
+✓ Tanks collection will be empty
+✓ Your app will show "No tanks found"
+✓ Tanks will NOT reload automatically
+✓ You can add new tanks manually when needed
+
+═══════════════════════════════════════════════════════════════
+RECOMMENDED: OPTION 1 (Firebase Console)
+═══════════════════════════════════════════════════════════════
+
+It's faster and easier to delete from Firebase Console directly.
+Just follow the steps above.
+
+═══════════════════════════════════════════════════════════════
